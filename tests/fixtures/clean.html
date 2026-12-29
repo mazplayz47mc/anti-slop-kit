@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Clean landing</title><link rel="stylesheet" href="tokens.css"></head>
+<body>
+  <header class="container">
+    <h1 class="brand-headline">Inventory tracking for field teams</h1>
+    <p class="lead">Scan, count, and reconcile stock from any device.</p>
+    <button class="cta primary" type="button">Start counting</button>
+  </header>
+  <section class="grid">
+    <article class="card">
+      <h2 class="card-title">Receive stock</h2>
+      <p class="card-text">Receive deliveries against a purchase order.</p>
+    </article>
+  </section>
+  <style>
+    :root { --brand: hsl(215, 72%, 32%); --accent: hsl(212, 92%, 53%); --muted: hsl(220, 12%, 50%); }
+    .container { max-width: 800px; margin: 0 auto; padding: 1rem; }
+    .brand-headline { font-family: var(--font-body, system-ui); font-size: 1.5rem; }
+    .lead { color: var(--muted); }
+    .cta { background: var(--accent); color: white; border-radius: var(--radius-md, 6px); }
+    button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  </style>
+</body></html>
